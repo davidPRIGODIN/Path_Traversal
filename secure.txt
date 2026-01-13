@@ -1,0 +1,4 @@
+
+RedirectMatch 403 "/\.\."
+RedirectMatch 403 "/cgi-bin/\.\."
+
